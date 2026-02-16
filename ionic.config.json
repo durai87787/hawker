@@ -1,0 +1,7 @@
+{
+  "name": "Small Industries",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
